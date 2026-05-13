@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "agent-teams",
+  "owner": "devxoul",
+  "repo": "agent-messenger",
+  "path": "skills/agent-teams",
+  "branch": "main",
+  "sha": "6893222238f7fb86c9ace31da02d01426e8939ed",
+  "source": "manual"
+}
